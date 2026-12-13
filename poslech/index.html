@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poslechni si zadání · Sylva učí</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#e3f2f0;color:#1f2a2a;display:flex;min-height:100vh;align-items:center;justify-content:center}
+main{background:#fff;max-width:560px;width:calc(100% - 32px);margin:16px;border-radius:24px;padding:28px 24px;box-shadow:0 6px 24px rgba(0,0,0,.08);text-align:center}
+.brand{display:inline-block;background:#2a7f7a;color:#fff;border-radius:99px;padding:4px 14px;font-size:14px;font-weight:600}
+h1{font-size:18px;color:#5a6a69;font-weight:600;margin:14px 0 6px}
+#txt{font-size:24px;line-height:1.45;margin:10px 0 24px}
+button{font:inherit;border:0;border-radius:18px;cursor:pointer}
+#play{background:#f2b134;color:#1f2a2a;font-size:26px;font-weight:700;padding:18px 34px;width:100%}
+#play:focus-visible,#slow:focus-visible{outline:3px solid #2a7f7a;outline-offset:3px}
+#slow{background:#e2effa;color:#1f2a2a;font-size:18px;padding:12px 20px;margin-top:12px;width:100%}
+#note{font-size:14px;color:#5a6a69;margin-top:16px;min-height:1em}
+</style></head><body><main>
+<span class="brand">Sylva učí</span>
+<h1 id="ttl"></h1>
+<p id="txt"></p>
+<button id="play" type="button"></button>
+<button id="slow" type="button"></button>
+<p id="note" role="status"></p>
+</main>
+<script>
+const D={"cz-1a": {"t": "List 1: Počítáme", "s": "Vypočítej příklady a výsledek napiš do rámečku."}, "cz-1b": {"t": "List 1: Počítáme", "s": "Vybarvi všechna sudá čísla. Sudá čísla můžeš rozdělit na dvě stejné poloviny."}, "cz-1c": {"t": "List 1: Počítáme", "s": "Doplň číselnou řadu. Každé další číslo je o deset větší."}, "cz-1d": {"t": "List 1: Počítáme", "s": "Přečti si slovní úlohu a vypočítej ji. Máma koupila tři balíčky bonbonů. V každém balíčku je pět bonbonů. Kolik bonbonů máma koupila?"}, "cz-2a": {"t": "List 2: Slova a písmena", "s": "Rozděl slova na slabiky. Mezi slabiky udělej svislou čárku. Pomůže ti vytleskávání."}, "cz-2b": {"t": "List 2: Slova a písmena", "s": "Podtrhni podstatná jména. To jsou slova, která označují osoby, zvířata, věci nebo místa."}, "cz-2c": {"t": "List 2: Slova a písmena", "s": "Doplň i nebo y. Po tvrdých souhláskách píšeme y, po měkkých souhláskách píšeme i."}, "cz-2d": {"t": "List 2: Slova a písmena", "s": "Přeházená písmena. Poskládej z písmen správné slovo a napiš ho na čáru."}, "cz-3a": {"t": "List 3: Čtu s porozuměním", "s": "Poslechni si příběh. Tom má psa Bena. Ben je hnědý a má jedno bílé ucho. Každé ráno spolu chodí do parku. V parku Ben běhá za míčkem. Když prší, zůstávají doma a Tom Benovi čte z knížky."}, "cz-3b": {"t": "List 3: Čtu s porozuměním", "s": "Odpověz na otázky. První otázka: Jak se jmenuje pes? Druhá otázka: Jakou barvu má jedno Benovo ucho?"}, "cz-3c": {"t": "List 3: Čtu s porozuměním", "s": "Odpověz na otázku: Kam chodí Tom s Benem každé ráno? A co tam Ben dělá?"}, "cz-3d": {"t": "List 3: Čtu s porozuměním", "s": "Odpověz na otázku: Co dělají Tom a Ben, když prší?"}, "cz-4a": {"t": "List 4: Pozorně poslouchej", "s": "Vybarvi kruh modrou barvou a čtverec červenou barvou. Trojúhelník nech bílý."}, "cz-4b": {"t": "List 4: Pozorně poslouchej", "s": "Do pravého horního rohu rámečku nakresli sluníčko. Do levého dolního rohu nakresli kytičku."}, "cz-4c": {"t": "List 4: Pozorně poslouchej", "s": "Spočítej hvězdičky a jejich počet napiš do rámečku."}, "cz-4d": {"t": "List 4: Pozorně poslouchej", "s": "Zakroužkuj zvíře, které má nejvíc nohou."}, "en-1a": {"t": "Sheet 1: Numbers", "s": "Work out the sums and write the answers in the boxes."}, "en-1b": {"t": "Sheet 1: Numbers", "s": "Colour in all the even numbers. Even numbers can be split into two equal halves."}, "en-1c": {"t": "Sheet 1: Numbers", "s": "Fill in the number pattern. Each number is ten more than the one before."}, "en-1d": {"t": "Sheet 1: Numbers", "s": "Read the word problem and solve it. Mum bought three bags of sweets. There are five sweets in each bag. How many sweets did Mum buy?"}, "en-2a": {"t": "Sheet 2: Words and letters", "s": "Clap each word and count the syllables. Write the number in the box."}, "en-2b": {"t": "Sheet 2: Words and letters", "s": "Underline the nouns. Nouns are words for people, animals, things or places."}, "en-2c": {"t": "Sheet 2: Words and letters", "s": "Make each word plural. Add s or e s."}, "en-2d": {"t": "Sheet 2: Words and letters", "s": "Mixed-up letters. Put the letters in the right order to make a word and write it on the line."}, "en-3a": {"t": "Sheet 3: Reading for meaning", "s": "Listen to the story. Tom has a dog called Ben. Ben is brown and has one white ear. Every morning they go to the park together. In the park, Ben runs after a ball. When it rains, they stay at home and Tom reads Ben a book."}, "en-3b": {"t": "Sheet 3: Reading for meaning", "s": "Answer the questions. Question one: What is the dog called? Question two: What colour is one of Ben's ears?"}, "en-3c": {"t": "Sheet 3: Reading for meaning", "s": "Answer the question: Where do Tom and Ben go every morning? And what does Ben do there?"}, "en-3d": {"t": "Sheet 3: Reading for meaning", "s": "Answer the question: What do Tom and Ben do when it rains?"}, "en-4a": {"t": "Sheet 4: Listen carefully", "s": "Colour the circle blue and the square red. Leave the triangle white."}, "en-4b": {"t": "Sheet 4: Listen carefully", "s": "Draw a sun in the top right corner of the frame. Draw a flower in the bottom left corner."}, "en-4c": {"t": "Sheet 4: Listen carefully", "s": "Count the stars and write the number in the box."}, "en-4d": {"t": "Sheet 4: Listen carefully", "s": "Circle the animal that has the most legs."}};
+const id=new URLSearchParams(location.search).get('id')||'';
+const en=id.startsWith('en-');
+const L=en?{play:'▶ Play',slow:'🐢 Play slowly',none:'Task not found. Please scan the QR code again.',nov:'Your browser cannot read aloud. Please ask an adult to read the task.',lang:'en-GB'}
+          :{play:'▶ Přehrát',slow:'🐢 Přehrát pomaleji',none:'Zadání nenalezeno. Naskenuj QR kód znovu.',nov:'Tvůj prohlížeč neumí číst nahlas. Požádej dospělého, ať ti zadání přečte.',lang:'cs-CZ'};
+document.documentElement.lang=en?'en':'cs';
+const item=D[id];
+const $=s=>document.getElementById(s);
+$('play').textContent=L.play;$('slow').textContent=L.slow;
+if(!item){$('txt').textContent=L.none;$('play').hidden=true;$('slow').hidden=true;}
+else{$('ttl').textContent=item.t;$('txt').textContent=item.s;}
+function pickVoice(){const v=speechSynthesis.getVoices();const p=L.lang.slice(0,2);return v.find(x=>x.lang.replace('_','-')===L.lang)||v.find(x=>x.lang.toLowerCase().startsWith(p));}
+function speak(rate){
+  if(!('speechSynthesis' in window)){ $('note').textContent=L.nov; return; }
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(item.s);u.lang=L.lang;u.rate=rate;const v=pickVoice();if(v)u.voice=v;
+  speechSynthesis.speak(u);
+}
+$('play').onclick=()=>speak(0.95);
+$('slow').onclick=()=>speak(0.7);
+if('speechSynthesis' in window)speechSynthesis.getVoices();
+</script></body></html>
