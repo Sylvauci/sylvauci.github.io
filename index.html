@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sylva učí – pracovní listy, hry a doučování od speciální pedagožky</title>
+<meta name="description" content="Pracovní listy k tisku, hry, prezentace a online doučování od speciální pedagožky Bc. Sylvy Čadinové. Pro děti s dyslexií, ADHD a dalšími obtížemi v učení.">
+<meta property="og:title" content="Sylva učí">
+<meta property="og:description" content="Pracovní listy, hry a online doučování od speciální pedagožky.">
+<meta property="og:image" content="https://sylvauci.github.io/cover-01.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6SP5W24FVG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6SP5W24FVG');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f2524);--ink:light-dark(#1f2a2a,#eaf4f2);--soft:light-dark(#4a5a59,#b9cfcc);--teal:light-dark(#2a7f7a,#5cc2b9);--tealdeep:light-dark(#1e5f5b,#163a38);--mint:light-dark(#e3f2f0,#16403d);--sun:#f2b134;--line:light-dark(#cfe5e1,#23504c);--card:light-dark(#ffffff,#13302e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:var(--navh,130px);scroll-behavior:smooth}
+section[id],header[id],footer[id]{scroll-margin-top:var(--navh,130px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--teal)}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,58px);font-weight:800}
+h2{font-size:clamp(30px,3.6vw,42px);font-weight:800;margin-bottom:14px}
+h3{font-size:24px;font-weight:600}
+p{margin:0 0 12px;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:10px max(5vw,16px)}
+.logo{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:24px;color:var(--teal);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+nav a.l{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:8px 0}
+nav a.l:hover{color:var(--teal)}
+.hero{background-color:var(--mint);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:26px 26px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.lead{font-size:19px;color:var(--soft);margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--teal);cursor:pointer;font-family:inherit}
+.btn.main{background:var(--teal);color:#fff}
+.btn.main:hover{background:var(--tealdeep);border-color:var(--tealdeep)}
+.btn.ghost{background:var(--card);color:var(--teal)}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn[aria-disabled=true]{opacity:.55;cursor:default;pointer-events:none}
+.note{font-size:14px;color:var(--soft);margin-top:12px}
+.fan{position:relative;height:clamp(320px,38vw,470px)}
+.fan img{position:absolute;width:52%;border-radius:6px;box-shadow:0 10px 24px rgba(20,60,58,.22);background:#fff;border:1px solid var(--line)}
+.fan .a{left:2%;top:10%;transform:rotate(-8deg)}
+.fan .b{left:46%;top:12%;transform:rotate(7deg)}
+.fan .c{left:24%;top:2%;transform:rotate(-1deg);z-index:2}
+.fan svg{position:absolute;z-index:3}
+.price{position:absolute;z-index:4;right:2%;bottom:4%;background:var(--sun);color:#3a2a00;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:22px;line-height:1;padding:16px 18px;border-radius:50%;width:104px;height:104px;display:grid;place-items:center;text-align:center;transform:rotate(-10deg)}
+.price small{display:block;font-size:13px;font-weight:600}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.inbox{list-style:none;padding:0;margin:14px 0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:8px 18px}
+.inbox li{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.inbox li::before{content:"";flex:none;width:18px;height:18px;margin-top:4px;background:var(--sun);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.buybox{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;border-top:1px solid var(--line);padding-top:18px}
+.big{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:40px;color:var(--teal);white-space:nowrap}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.thumbs img{border:1px solid var(--line);border-radius:6px;background:#fff}
+.thumbs figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.thumbs figure{margin:0}
+.mint{background:var(--mint)}
+.free{background:#b5332e;color:#fff;padding:clamp(24px,3vw,40px) max(5vw,16px);position:relative;z-index:2}
+.hero{position:relative;z-index:1;overflow:hidden}
+.freelist{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:22px}
+.freelist a{display:flex;flex-direction:column;background:#fff;color:#1f2a2a;border-radius:12px;overflow:hidden;text-decoration:none}
+.freelist img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#f6efe9;padding:6px}
+.freelist span{padding:8px 10px;font-weight:700;font-size:14px;line-height:1.3}
+.freein{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:28px;align-items:center}
+.freein img{border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.25);background:#fff}
+.free h2{color:#fff;margin:10px 0 8px}
+.free p{color:#fbe3e1}
+.free .tag.on{background:#e2a93b;color:#3a2a00}
+.free .btn.main{background:#fff;color:#b5332e;border-color:#fff}
+.free .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+@media(max-width:600px){.freein{grid-template-columns:minmax(0,1fr)}.freein img{max-width:160px}}
+
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:18px;margin-top:18px}
+.prod{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s}
+.prod:hover{transform:translateY(-3px)}
+.prod img{width:100%;aspect-ratio:3/4;object-fit:contain;background:var(--mint);padding:8px}
+.pbody{display:flex;flex-direction:column;gap:3px;padding:12px 14px 14px}
+.pbody b{font-size:17px}
+.pbody span{font-size:14px;color:var(--soft)}
+.pbody .pp{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:22px;color:var(--teal)}
+.pbody .tag{font-size:12px;color:#fff}
+
+.series{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:20px}
+.pk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.pk b{font-size:17px}
+.pk span{font-size:14px;color:var(--soft)}
+.tag{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--mint);color:var(--teal)}
+.tag.on{background:var(--teal);color:#fff}
+.teach{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:18px;margin-top:18px}
+.teach .card h3{margin-bottom:8px;color:var(--teal)}
+.teach ul{margin:8px 0 0;padding-left:20px}
+.teach .card{display:flex;flex-direction:column}
+.cena{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-family:"Baloo 2",sans-serif;font-weight:800;font-size:30px;color:var(--teal);white-space:nowrap;margin-top:auto}
+.cena span{font-family:Nunito,sans-serif;font-weight:600;font-size:16px;color:var(--soft)}
+.bal{margin:4px 0 0;font-size:15px;color:var(--soft)}
+.about{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:32px;align-items:center}
+.me{position:relative;max-width:240px}
+.me img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--card)}
+.badge{position:absolute;right:-8px;bottom:-4px;width:92px;height:92px;border-radius:50%;background:var(--sun);color:#3a2a00;display:grid;place-items:center;text-align:center;font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1;transform:rotate(-8deg)}
+.badge b{font-size:34px;display:block}
+.badge span{font-size:13px}
+footer{background:var(--tealdeep);color:#e6f3f1}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+footer p{margin:0;font-size:15px}
+@media(prefers-reduced-motion:no-preference){.fan .c{animation:lift .9s ease-out both}@keyframes lift{from{transform:translateY(18px) rotate(-1deg);opacity:0}}}
+@media(max-width:860px){.hero .wrap,.grid2{grid-template-columns:minmax(0,1fr)}.fan{height:clamp(300px,70vw,440px)}}
+@media(max-width:600px){nav a.l{font-size:15px}.about{grid-template-columns:minmax(0,1fr)}.me{max-width:200px}.thumbs figcaption{display:none}}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.social a{color:#fff;background:rgba(255,255,255,.16);padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700}.social a:hover{background:rgba(255,255,255,.3)}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#f2b134" d="M12 1.5l3 7 7.5.6-5.7 5 1.8 7.4L12 17.6 5.4 21.5l1.8-7.4-5.7-5 7.5-.6z"/></svg>Sylva učí</a>
+  <a class="l" href="#materialy">Pracovní listy</a>
+  <a class="l" href="#hry">Hry</a>
+  <a class="l" href="#ucitele">Pro učitele</a>
+  <a class="l" href="#jazyky">Jazyky</a>
+  <a class="l" href="#stredni">SŠ a SOU</a>
+  <a class="l" href="#tabor">Táborové hry</a>
+  <a class="l" href="#druziny">Pro družiny</a>
+  <a class="l" href="#rodice">Pro rodiče</a>
+  <a class="l" href="#zdarma">Zdarma</a>
+  <a class="l" href="#doucovani">Doučování</a>
+  <a class="l" href="#o-mne">O mně</a>
+  <a class="l" href="#kontakt">Kontakt</a>
+</div></nav>
+<a href="https://payhip.com/Sylvauci" target="_blank" rel="noopener" style="display:block;background:#0f3d2e;text-decoration:none" aria-label="Vánoční dárek: zlaté učební karty zdarma ke každé objednávce českého materiálu"><img src="darek_banner.jpg" alt="Vánoční dárek: Zlaté karty zdarma ke každé objednávce – 32 učebních karet z češtiny a matematiky pro 1. stupeň" style="max-width:1240px;width:100%;margin:0 auto"></a>
+
+<style>
+.xmas{background:radial-gradient(ellipse at 50% 30%,#e0182c 0%,#a00a1c 60%,#78061a 100%);color:#fff;text-align:center;padding:22px 16px 24px;position:relative;overflow:hidden;box-shadow:inset 0 -6px 0 #ffce54}
+.xmas::before{content:"❄ ✦ ❄ ✦ ❄ ✦ ❄ ✦ ❄ ✦ ❄ ✦ ❄ ✦ ❄";position:absolute;inset:6px 0 auto;font-size:13px;letter-spacing:14px;opacity:.35;white-space:nowrap}
+.xmas .k{color:#ffce54;font-weight:800;letter-spacing:.08em;font-size:15px;margin-top:8px}
+.xmas .xbig{font-size:clamp(30px,6vw,54px);font-weight:900;line-height:1.1;margin:4px 0 8px;text-shadow:0 0 18px rgba(255,220,140,.75)}
+.xmas .code{display:inline-block;background:#ffce54;color:#78061a;font-weight:900;font-size:20px;padding:6px 20px;border-radius:999px;margin:0 6px;letter-spacing:.06em}
+.xmas p{margin:6px 0;font-size:16px}
+.xmas a.btn{display:inline-block;margin-top:12px;background:#fff;color:#a00a1c;font-weight:800;padding:10px 24px;border-radius:999px;text-decoration:none}
+</style>
+<section class="xmas" aria-label="Předvánoční akce">
+  <div class="k">🎁 PŘEDVÁNOČNÍ AKCE 🎄</div>
+  <div class="xbig">−50 % na všechny materiály</div>
+  <p>Při nákupu na Payhipu zadejte kód <span class="code">VANOCE</span> — platí do 24. 12. 2026</p>
+  <a class="btn" href="https://payhip.com/Sylvauci" target="_blank" rel="noopener">Nakoupit se slevou →</a>
+</section>
+
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <h1>Učení krok za krokem, i když to zatím nejde samo</h1>
+    <p class="lead">Pracovní listy k tisku a online doučování od speciální pedagožky. Pro děti s dyslexií, ADHD a dalšími obtížemi v učení i pro všechny, kterým se hodí klidné tempo.</p>
+    <div class="btns">
+      <a class="btn main js-buy" href="#materialy">Koupit balíček za 99 Kč</a>
+      <a class="btn ghost js-sample" href="#materialy">Ukázka zdarma</a>
+    </div>
+    <p class="note js-state"></p>
+  </div>
+  <div class="fan" aria-label="Ukázky pracovních listů z balíčku Čtení krok za krokem">
+    <img class="a" src="p1-03.png" alt="List 1: Najdi písmeno b">
+    <img class="b" src="p9-11.png" alt="List 9: Krátký příběh s otázkami">
+    <img class="c" src="cover-01.png" alt="Titulní strana balíčku Čtení krok za krokem">
+    <div class="price">99 Kč<small>13 stran</small></div>
+  </div>
+</div></header>
+
+<section class="free" id="zdarma"><div class="wrap freein">
+  <img src="c_vanoce.jpg" alt="Vánoční bojovka zdarma">
+  <div>
+    <span class="tag on">Zdarma</span>
+    <h2>Vánoční bojovka zdarma, celá</h2>
+    <p>Kompletní šifrovací hra pro děti od 6 let: 16 karet s otázkami o Ježíškovi, kaprovi, adventu a Mikuláši, šifrovací kartičky, tajenka a řešení. Stačí zadat e-mail a PDF vám hned přijde.</p>
+    <div class="btns"><a class="btn main" href="https://payhip.com/b/caQXx" target="_blank" rel="noopener">Stáhnout zdarma</a><a class="btn ghost" href="https://payhip.com/b/OPq9G" target="_blank" rel="noopener">English version (free)</a></div>
+  </div>
+</div>
+<div class="wrap"><h3 style="color:#fff;margin-top:26px">Další materiály zdarma</h3><div class="freelist"><a href="https://payhip.com/b/erLXN" target="_blank" rel="noopener"><img src="c_r_poradna.jpg" alt="Kdy jít do poradny? Kontrolní seznam" loading="lazy"><span>🔍 Kdy jít do poradny? Kontrolní seznam pro rodiče</span></a><a href="https://payhip.com/b/3NvMt" target="_blank" rel="noopener"><img src="c_r_poradna_en.jpg" alt="When to ask for help? Checklist" loading="lazy"><span>When to ask for help? Checklist for parents (EN)</span></a><a href="https://payhip.com/b/mxeiD" target="_blank" rel="noopener"><img src="c_vanbal.jpg" alt="Vánoční balíček zdarma" loading="lazy"><span>🎄 Vánoční balíček: girlanda, cedule na dveře, nástěnka a 5 vystřihovánek</span></a><a href="https://payhip.com/b/HcX7x" target="_blank" rel="noopener"><img src="c_mikulas.jpg" alt="Mikulášský list" loading="lazy"><span>Mikulášský list – vyjmenovaná slova po M</span></a><a href="https://payhip.com/b/C6T8q" target="_blank" rel="noopener"><img src="c_podlozka.jpg" alt="Dubová podložka" loading="lazy"><span>Dubová podložka – pracovní list</span></a><a href="https://payhip.com/b/n0iLZ" target="_blank" rel="noopener"><img src="cover-01.png" alt="Ukázka Čtení krok za krokem" loading="lazy"><span>Ukázka: Čtení krok za krokem</span></a><a href="https://payhip.com/b/w53Z7" target="_blank" rel="noopener"><img src="c_trivet.jpg" alt="Oak trivet worksheet" loading="lazy"><span>Oak trivet worksheet (EN)</span></a></div></div>
+</section>
+
+<section class="band" id="materialy"><div class="wrap grid2">
+  <div class="card">
+    <span class="tag on">Nové · 1.–2. třída</span>
+    <h2 style="margin-top:12px">Čtení krok za krokem</h2>
+    <p>Deset pracovních listů, které vedou dítě od rozlišování písmen přes slabiky a slova až ke krátkému příběhu. Velké písmo, málo úkolů na stránce a jednoduché zadání. Na konci každého listu jsou hvězdičky za snahu.</p>
+    <ul class="inbox">
+      <li>10 pracovních listů A4 k tisku</li>
+      <li>Rozlišování b, d a p</li>
+      <li>Slabiky, skládání slov, rýmy</li>
+      <li>Čtení vět a příběhu s porozuměním</li>
+      <li>Čtecí deník na 10 dní</li>
+      <li>Návod pro rodiče a diplom</li>
+    </ul>
+    <div class="buybox">
+      <span class="big">99 Kč</span>
+      <a class="btn main js-buy" href="#materialy">Koupit a stáhnout PDF</a>
+      <a class="btn ghost js-sample" href="#materialy">Stáhnout ukázku zdarma</a>
+    </div>
+    <p class="note">PDF dostanete hned po zaplacení e-mailem. Licence platí pro jednu rodinu nebo jednu třídu.</p>
+  </div>
+  <div>
+    <div class="thumbs">
+      <figure><img src="p1-03.png" alt="Najdi písmeno b"><figcaption>Najdi písmeno b</figcaption></figure>
+      <figure><img src="p5-07.png" alt="Čtecí okénko"><figcaption>Čtecí okénko</figcaption></figure>
+      <figure><img src="p9-11.png" alt="Krátký příběh"><figcaption>Krátký příběh</figcaption></figure>
+    </div>
+    <h3 style="margin-top:28px">Jak s listy pracovat</h3>
+    <p>Stačí jeden list denně, nejvýš 10 až 15 minut. Dítě čte nahlas, vy ukazujete prstem nebo čtecím okénkem. Chválíte snahu, ne bezchybnost.</p>
+  </div>
+</div></section>
+
+<section class="band mint" id="hry"><div class="wrap">
+  <h2>Hry a další materiály</h2>
+  <p>Šifrovací bojovky, pexeso, tvořivé dílničky, jmenovky a pracovní listy k tisku. Po zaplacení dostanete PDF hned e-mailem.</p>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/HcX7x" target="_blank" rel="noopener"><img src="c_mikulas.jpg" alt="Mikulášský list – vyjmenovaná slova po M" loading="lazy"><span class="pbody"><span class="tag on">Zdarma</span><b>Mikulášský list</b><span>vyjmenovaná slova po M · 3.–4. třída</span><span class="pp">0 Kč</span></span></a><a class="prod" href="https://payhip.com/b/nK3C4" target="_blank" rel="noopener"><img src="c_omal.jpg" alt="Omalovánky podle věku a povolání" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Omalovánky podle věku</b><span>3–4 · 5–6 · 7–9 let · povolání</span><span class="pp">69 Kč</span></span></a><a class="prod" href="https://payhip.com/b/rTJeR" target="_blank" rel="noopener"><img src="c_kosticky.jpg" alt="Kostičkový svět" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Kostičkový svět</b><span>vybarvi podle čísel · 1.–2. třída</span><span class="pp">59 Kč</span></span></a><a class="prod" href="https://payhip.com/b/yMFBj" target="_blank" rel="noopener"><img src="c_diplomy.jpg" alt="Diplomy pro děti" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Diplomy pro děti</b><span>26 diplomů · holky i kluci</span><span class="pp">49 Kč</span></span></a><a class="prod" href="https://payhip.com/b/8z5bv" target="_blank" rel="noopener"><img src="c_jmenovky.jpg" alt="Jmenovky pro žáky" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Jmenovky pro žáky</b><span>371 jmen z kalendáře · 40 obrázků</span><span class="pp">49 Kč</span></span></a><a class="prod" href="https://payhip.com/b/C6T8q" target="_blank" rel="noopener"><img src="c_podlozka.jpg" alt="Dubová podložka – pracovní list" loading="lazy"><span class="pbody"><span class="tag on">Zdarma</span><b>Dubová podložka</b><span>pracovní list · pracovní činnosti</span><span class="pp">0 Kč</span></span></a><a class="prod" href="https://payhip.com/b/fOzIA" target="_blank" rel="noopener"><img src="c_dilnicky.jpg" alt="Tvořivé dílničky" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Tvořivé dílničky</b><span>20 výrobků na celý rok · od 3 let</span><span class="pp">129 Kč</span></span></a><a class="prod" href="https://payhip.com/b/caQXx" target="_blank" rel="noopener"><img src="c_vanoce.jpg" alt="Vánoční bojovka" loading="lazy"><span class="pbody"><span class="tag on">Zdarma</span><b>Vánoční bojovka</b><span>šifrovací hra · od 6 let</span><span class="pp">0 Kč</span></span></a><a class="prod" href="https://payhip.com/b/o0mgU" target="_blank" rel="noopener"><img src="c_balicek.jpg" alt="Balíček 3 bojovek" loading="lazy"><span class="pbody"><span class="tag on">Výhodně</span><b>Balíček 3 bojovek</b><span>Zimní + Velikonoční + Lesní</span><span class="pp">249 Kč</span></span></a><a class="prod" href="https://payhip.com/b/sICdc" target="_blank" rel="noopener"><img src="c_zimni.jpg" alt="Zimní bojovka" loading="lazy"><span class="pbody"><b>Zimní bojovka</b><span>šifrovací hra · od 6 let</span><span class="pp">89 Kč</span></span></a><a class="prod" href="https://payhip.com/b/DGeVL" target="_blank" rel="noopener"><img src="c_velikonocni.jpg" alt="Velikonoční bojovka" loading="lazy"><span class="pbody"><b>Velikonoční bojovka</b><span>šifrovací hra · od 6 let</span><span class="pp">89 Kč</span></span></a><a class="prod" href="https://payhip.com/b/OfFdZ" target="_blank" rel="noopener"><img src="c_lesni.jpg" alt="Lesní bojovka" loading="lazy"><span class="pbody"><b>Lesní bojovka</b><span>šifrovací hra · od 6 let</span><span class="pp">89 Kč</span></span></a><a class="prod" href="https://payhip.com/b/0WwXQ" target="_blank" rel="noopener"><img src="c_pexeso.jpg" alt="Zimní pexeso" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Zimní pexeso</b><span>obrázkové i čtecí · od 4 let</span><span class="pp">49 Kč</span></span></a></div>
+  <h3 style="margin-top:34px">In English</h3>
+  <p>English versions of the games for international families and schools.</p>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/ndR36" target="_blank" rel="noopener"><img src="c_colour.jpg" alt="Colouring Pages by Age" loading="lazy"><span class="pbody"><span class="tag on">New</span><b>Colouring Pages by Age</b><span>ages 3–9 · incl. jobs</span><span class="pp">69 Kč</span></span></a><a class="prod" href="https://payhip.com/b/jYFZK" target="_blank" rel="noopener"><img src="c_pixel.jpg" alt="Pixel World" loading="lazy"><span class="pbody"><span class="tag on">New</span><b>Pixel World</b><span>colour by number</span><span class="pp">59 Kč</span></span></a><a class="prod" href="https://payhip.com/b/nxXUW" target="_blank" rel="noopener"><img src="c_certs.jpg" alt="Certificates for Kids" loading="lazy"><span class="pbody"><span class="tag on">New</span><b>Certificates</b><span>26 awards</span><span class="pp">49 Kč</span></span></a><a class="prod" href="https://payhip.com/b/tYC9d" target="_blank" rel="noopener"><img src="c_club.jpg" alt="After-School Club Games" loading="lazy"><span class="pbody"><b>Club Games</b><span>30 games + cards</span><span class="pp">119 Kč</span></span></a><a class="prod" href="https://payhip.com/b/RmSU0" target="_blank" rel="noopener"><img src="c_camp.jpg" alt="Whole-Camp Games" loading="lazy"><span class="pbody"><b>Whole-Camp Games</b><span>2 week-long games</span><span class="pp">249 Kč</span></span></a><a class="prod" href="https://payhip.com/b/VanXS" target="_blank" rel="noopener"><img src="c_nametags.jpg" alt="Name tags for students" loading="lazy"><span class="pbody"><span class="tag on">New</span><b>Name tags</b><span>185 names · 40 pictures</span><span class="pp">49 Kč</span></span></a><a class="prod" href="https://payhip.com/b/w53Z7" target="_blank" rel="noopener"><img src="c_trivet.jpg" alt="Oak trivet worksheet" loading="lazy"><span class="pbody"><span class="tag on">Free</span><b>Oak trivet worksheet</b><span>design &amp; technology</span><span class="pp">Free</span></span></a><a class="prod" href="https://payhip.com/b/zPBX3" target="_blank" rel="noopener"><img src="c_crafts.jpg" alt="Craft Workshops" loading="lazy"><span class="pbody"><b>Craft Workshops</b><span>20 seasonal crafts</span><span class="pp">129 Kč</span></span></a><a class="prod" href="https://payhip.com/b/OPq9G" target="_blank" rel="noopener"><img src="c_christmas.jpg" alt="Christmas Code Hunt" loading="lazy"><span class="pbody"><span class="tag on">Free</span><b>Christmas Code Hunt</b><span>full game</span><span class="pp">Free</span></span></a><a class="prod" href="https://payhip.com/b/RfsyT" target="_blank" rel="noopener"><img src="c_bundle_en.jpg" alt="Code Hunts Bundle" loading="lazy"><span class="pbody"><b>Code Hunts Bundle</b><span>3 games</span><span class="pp">249 Kč</span></span></a><a class="prod" href="https://payhip.com/b/l1bGT" target="_blank" rel="noopener"><img src="c_winter.jpg" alt="Winter Code Hunt" loading="lazy"><span class="pbody"><b>Winter Code Hunt</b><span>+ Easter, Forest</span><span class="pp">89 Kč</span></span></a><a class="prod" href="https://payhip.com/b/ec8yl" target="_blank" rel="noopener"><img src="c_memory.jpg" alt="Winter Memory Game" loading="lazy"><span class="pbody"><b>Winter Memory Game</b><span>picture & reading</span><span class="pp">49 Kč</span></span></a></div>
+  <p class="note"><a href="https://payhip.com/Sylvauci" target="_blank" rel="noopener">Zobrazit celý obchod Sylva učí →</a></p>
+</div></section>
+
+<section class="band" id="ucitele"><div class="wrap">
+  <h2>Pro učitelky a učitele</h2>
+  <p>Pracovní listy podle RVP ZV, odstupňované podle ročníků. Každý balíček má 10 listů z češtiny, matematiky a věcného učení a řešení ke všem úlohám. Hodí se do výuky, na opakování, suplování i pro žáky s IVP.</p>
+  <h3 style="margin-top:22px">1. stupeň</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/idqsy" target="_blank" rel="noopener"><img src="c_pl1.jpg" alt="Pracovní listy 1. třída" loading="lazy"><span class="pbody"><span class="tag on">1. třída</span><b>Pracovní listy 1. třída</b><span>ČJ · M · prvouka · 10 listů + řešení</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/FlgJ4" target="_blank" rel="noopener"><img src="c_pl2.jpg" alt="Pracovní listy 2. třída" loading="lazy"><span class="pbody"><span class="tag on">2. třída</span><b>Pracovní listy 2. třída</b><span>ČJ · M · prvouka · 10 listů + řešení</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/WfEz4" target="_blank" rel="noopener"><img src="c_pl3.jpg" alt="Pracovní listy 3. třída" loading="lazy"><span class="pbody"><span class="tag on">3. třída</span><b>Pracovní listy 3. třída</b><span>ČJ · M · prvouka · 10 listů + řešení</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/vzl1e" target="_blank" rel="noopener"><img src="c_pl4.jpg" alt="Pracovní listy 4. třída" loading="lazy"><span class="pbody"><span class="tag on">4. třída</span><b>Pracovní listy 4. třída</b><span>ČJ · M · přírodověda · vlastivěda · 10 listů + řešení</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/IlmGS" target="_blank" rel="noopener"><img src="c_pl5.jpg" alt="Pracovní listy 5. třída" loading="lazy"><span class="pbody"><span class="tag on">5. třída</span><b>Pracovní listy 5. třída</b><span>ČJ · M · přírodověda · vlastivěda · 10 listů + řešení</span><span class="pp">99 Kč</span></span></a></div>
+  <h3 style="margin-top:30px">2. stupeň – prezentace na celý rok</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/iaDkC" target="_blank" rel="noopener"><img src="c_sila.jpg" alt="Síla – prezentace fyzika 7. ročník" loading="lazy"><span class="pbody"><span class="tag on">7. třída · NOVINKA</span><b>Fyzika 7 – Síla</b><span>15 snímků · siloměr, šipky, gravitace, skládání sil, tření · PPTX + PDF</span><span class="pp">89 Kč</span></span></a><a class="prod" href="https://payhip.com/b/etuTd" target="_blank" rel="noopener"><img src="c_forces.jpg" alt="Forces – Physics Grade 7 slides" loading="lazy"><span class="pbody"><span class="tag on">EN</span><b>Forces – Physics Grade 7</b><span>15 slides · PPTX + PDF</span><span class="pp">89 Kč</span></span></a><a class="prod" href="https://payhip.com/b/laA0y" target="_blank" rel="noopener"><img src="c_zem7.jpg" alt="Zeměpis 7. ročník – Kde co leží? prezentace" loading="lazy"><span class="pbody"><span class="tag on">7. třída · NOVINKA</span><b>Zeměpis 7 – Kde co leží?</b><span>Obsáhlá prezentace: 67 snímků · vodstvo a pobřeží všech světadílů · 13 map, 6 slepých map, kvízy · PPTX + PDF</span><span class="pp">190 Kč</span></span></a><a class="prod" href="https://payhip.com/b/h5pCi" target="_blank" rel="noopener"><img src="c_zem6.jpg" alt="Zeměpis 6. ročník prezentace" loading="lazy"><span class="pbody"><span class="tag on">6. třída</span><b>Zeměpis 6 – prezentace</b><span>10 prezentací září–červen · minimální výstupy · PPTX + PDF</span><span class="pp">299 Kč</span></span></a><a class="prod" href="https://payhip.com/b/3PnFT" target="_blank" rel="noopener"><img src="c_pri9.jpg" alt="Přírodopis 9. ročník prezentace" loading="lazy"><span class="pbody"><span class="tag on">9. třída</span><b>Přírodopis 9 – prezentace</b><span>10 prezentací podle ŠVP · geologie, půdy, ekologie · PPTX + PDF</span><span class="pp">299 Kč</span></span></a><a class="prod" href="https://payhip.com/b/1h2mM" target="_blank" rel="noopener"><img src="c_geo6.jpg" alt="Geography Grade 6 slides" loading="lazy"><span class="pbody"><span class="tag on">EN</span><b>Geography Grade 6</b><span>10 slide decks · PPTX + PDF</span><span class="pp">299 Kč</span></span></a><a class="prod" href="https://payhip.com/b/WjXQA" target="_blank" rel="noopener"><img src="c_bio9.jpg" alt="Biology Grade 9 slides" loading="lazy"><span class="pbody"><span class="tag on">EN</span><b>Biology & Geology Grade 9</b><span>10 slide decks · PPTX + PDF</span><span class="pp">299 Kč</span></span></a></div>
+  <h3 style="margin-top:30px">2. stupeň – pracovní listy</h3>
+  <div class="series"><div class="pk"><span class="tag">Připravuji</span><b>6. třída</b><span>ČJ, M, D, Z, Př, F, Ch</span></div><div class="pk"><span class="tag">Připravuji</span><b>7. třída</b><span>ČJ, M, D, Z, Př, F, Ch</span></div><div class="pk"><span class="tag">Připravuji</span><b>8. třída</b><span>ČJ, M, D, Z, Př, F, Ch</span></div><div class="pk"><span class="tag">Připravuji</span><b>9. třída</b><span>ČJ, M, D, Z, Př, F, Ch</span></div></div>
+</div></section>
+
+<section class="band" id="jazyky"><div class="wrap">
+  <span class="tag on">NOVINKA</span>
+  <h2 style="margin-top:12px">Cizí jazyky – angličtina, němčina, španělština</h2>
+  <p>Pracovní listy pro 3.–9. třídu a střední školu (úroveň A2 a B1). Zadání je česky, aby děti pracovaly samostatně, cvičení jsou v cizím jazyce. Ke všem úlohám je řešení.</p>
+  <h3 style="margin-top:22px">Angličtina</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/YHs7F" target="_blank" rel="noopener"><img src="c_en1.jpg" alt="Angličtina 1. stupeň" loading="lazy"><span class="pbody"><span class="tag on">3.–5. třída</span><b>Angličtina – 1. stupeň</b><span>18 listů + řešení</span><span class="pp">129 Kč</span></span></a><a class="prod" href="https://payhip.com/b/ewyup" target="_blank" rel="noopener"><img src="c_en2.jpg" alt="Angličtina 2. stupeň" loading="lazy"><span class="pbody"><span class="tag on">6.–9. třída</span><b>Angličtina – 2. stupeň</b><span>24 listů + řešení</span><span class="pp">159 Kč</span></span></a><a class="prod" href="https://payhip.com/b/9N6nH" target="_blank" rel="noopener"><img src="c_enss.jpg" alt="Angličtina střední škola" loading="lazy"><span class="pbody"><span class="tag on">SŠ · A2 + B1</span><b>Angličtina – střední škola</b><span>12 listů + řešení</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/fcyDB" target="_blank" rel="noopener"><img src="c_hryen.jpg" alt="Jazykové hry angličtina" loading="lazy"><span class="pbody"><span class="tag on">Hry</span><b>Jazykové hry – angličtina</b><span>kartičky · pexeso · vystřihovánky</span><span class="pp">99 Kč</span></span></a></div>
+  <h3 style="margin-top:30px">Němčina</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/PiZld" target="_blank" rel="noopener"><img src="c_de1.jpg" alt="Němčina 1. stupeň" loading="lazy"><span class="pbody"><span class="tag on">3.–5. třída</span><b>Němčina – 1. stupeň</b><span>18 listů + řešení</span><span class="pp">129 Kč</span></span></a><a class="prod" href="https://payhip.com/b/O1uCH" target="_blank" rel="noopener"><img src="c_de2.jpg" alt="Němčina 2. stupeň" loading="lazy"><span class="pbody"><span class="tag on">6.–9. třída</span><b>Němčina – 2. stupeň</b><span>24 listů + řešení</span><span class="pp">159 Kč</span></span></a><a class="prod" href="https://payhip.com/b/PY95k" target="_blank" rel="noopener"><img src="c_dess.jpg" alt="Němčina střední škola" loading="lazy"><span class="pbody"><span class="tag on">SŠ · A2 + B1</span><b>Němčina – střední škola</b><span>12 listů + řešení</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/P9Qhv" target="_blank" rel="noopener"><img src="c_hryde.jpg" alt="Jazykové hry němčina" loading="lazy"><span class="pbody"><span class="tag on">Hry</span><b>Jazykové hry – němčina</b><span>kartičky · pexeso · vystřihovánky</span><span class="pp">99 Kč</span></span></a></div>
+  <h3 style="margin-top:30px">Španělština</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/9kqDV" target="_blank" rel="noopener"><img src="c_es1.jpg" alt="Španělština 1. stupeň" loading="lazy"><span class="pbody"><span class="tag on">3.–5. třída</span><b>Španělština – 1. stupeň</b><span>18 listů + řešení</span><span class="pp">129 Kč</span></span></a><a class="prod" href="https://payhip.com/b/gh35Z" target="_blank" rel="noopener"><img src="c_es2.jpg" alt="Španělština 2. stupeň" loading="lazy"><span class="pbody"><span class="tag on">6.–9. třída</span><b>Španělština – 2. stupeň</b><span>24 listů + řešení</span><span class="pp">159 Kč</span></span></a><a class="prod" href="https://payhip.com/b/nJoZx" target="_blank" rel="noopener"><img src="c_esss.jpg" alt="Španělština střední škola" loading="lazy"><span class="pbody"><span class="tag on">SŠ · A2 + B1</span><b>Španělština – střední škola</b><span>12 listů + řešení</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/HaNn9" target="_blank" rel="noopener"><img src="c_hryes.jpg" alt="Jazykové hry španělština" loading="lazy"><span class="pbody"><span class="tag on">Hry</span><b>Jazykové hry – španělština</b><span>kartičky · pexeso · vystřihovánky</span><span class="pp">99 Kč</span></span></a></div>
+  <h3 style="margin-top:30px">Výzdoba třídy ve 4 jazycích</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/ikVJ2" target="_blank" rel="noopener"><img src="c_vitejte.jpg" alt="Výzdoba třídy Vítejte" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Výzdoba třídy „Vítejte“</b><span>girlanda CZ/EN/DE/ES · cedule na dveře · nástěnka</span><span class="pp">79 Kč</span></span></a><a class="prod" href="https://payhip.com/b/mxeiD" target="_blank" rel="noopener"><img src="c_vanbal.jpg" alt="Vánoční balíček zdarma" loading="lazy"><span class="pbody"><span class="tag on">Zdarma</span><b>Vánoční balíček</b><span>girlanda ve 4 jazycích · dveře · nástěnka · vystřihovánky</span><span class="pp">0 Kč</span></span></a></div>
+</div></section>
+
+<section class="band mint" id="stredni"><div class="wrap">
+  <span class="tag on">NOVINKA</span>
+  <h2 style="margin-top:12px">Střední školy a SOU – taháky, otázky, prezentace</h2>
+  <p>Přehledné taháky na jednu nebo dvě strany A4, kontrolní otázky s klíčem a hotová prezentace. Hodí se na výklad, opakování před písemkou i pro žáky, kteří potřebují oporu.</p>
+  <h3 style="margin-top:22px">Fyzika</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/qT9lu" target="_blank" rel="noopener"><img src="c_ss_pohyb.jpg" alt="Fyzika SŠ – tahák Pohyb tělesa" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Tahák: Pohyb tělesa</b><span>teorie + verze s řešenými příklady</span><span class="pp">49 Kč</span></span></a><a class="prod" href="https://payhip.com/b/Zc94Y" target="_blank" rel="noopener"><img src="c_ss_newton.jpg" alt="Fyzika SŠ – tahák Newtonovy zákony" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Tahák: Newtonovy zákony</b><span>teorie + verze s řešeným příkladem</span><span class="pp">49 Kč</span></span></a><a class="prod" href="https://payhip.com/b/7uWfM" target="_blank" rel="noopener"><img src="c_ss_otazky.jpg" alt="Fyzika SŠ – kontrolní otázky" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Kontrolní otázky</b><span>pohyb + Newtonovy zákony · 30 otázek s klíčem</span><span class="pp">39 Kč</span></span></a><a class="prod" href="https://payhip.com/b/VE1bw" target="_blank" rel="noopener"><img src="c_ss_prezentace.jpg" alt="Prezentace Pohyb tělesa" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Prezentace: Pohyb tělesa</b><span>14 snímků · PowerPoint + PDF</span><span class="pp">89 Kč</span></span></a></div>
+  <h3 style="margin-top:30px">Chemie – pro 8.–9. třídu i SŠ</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/07EUX" target="_blank" rel="noopener"><img src="c_prvky.jpg" alt="Chemie – tabulky prvků a názvosloví" loading="lazy"><span class="pbody"><span class="tag on">NOVINKA</span><b>Tabulky prvků a názvosloví</b><span>31 prvků · oxidační čísla · anionty · typy sloučenin · 2 strany A4</span><span class="pp">49 Kč</span></span></a><a class="prod" href="https://payhip.com/b/XVN6e" target="_blank" rel="noopener"><img src="c_elements.jpg" alt="Element tables and naming compounds" loading="lazy"><span class="pbody"><span class="tag on">English</span><b>Element tables &amp; naming</b><span>31 elements · ions · compounds</span><span class="pp">49 Kč</span></span></a></div>
+  <h3 style="margin-top:30px">Odborné předměty a biologie</h3>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/CGk2q" target="_blank" rel="noopener"><img src="c_ss_vytapeni.jpg" alt="Vytápění SŠ – tahák" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Tahák: Vytápění</b><span>paliva a spalování · tepelná pohoda · vodovod · kanalizace</span><span class="pp">59 Kč</span></span></a><a class="prod" href="https://payhip.com/b/H9knO" target="_blank" rel="noopener"><img src="c_ss_biologie.jpg" alt="Biologie a ekologie SOU – tahák" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Tahák: Biologie a ekologie (SOU)</b><span>viry · bakterie · sinice · rostliny · houby · lišejníky</span><span class="pp">49 Kč</span></span></a></div>
+</div></section>
+
+<section class="band" id="tabor"><div class="wrap">
+  <h2>Táborové hry</h2>
+  <p>Celotáborové hry s příběhem na celý týden: etapy, bodování, materiály k tisku a tipy pro děti se speciálními potřebami.</p>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/CEb9X" target="_blank" rel="noopener"><img src="c_tabor.jpg" alt="Celotáborové hry" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Celotáborové hry</b><span>Cesta kolem světa + Ostrov pokladu</span><span class="pp">249 Kč</span></span></a><a class="prod" href="https://payhip.com/b/RmSU0" target="_blank" rel="noopener"><img src="c_camp.jpg" alt="Whole-Camp Games" loading="lazy"><span class="pbody"><span class="tag on">English</span><b>Whole-Camp Games</b><span>2 week-long games</span><span class="pp">249 Kč</span></span></a><a class="prod" href="https://payhip.com/b/yMFBj" target="_blank" rel="noopener"><img src="c_diplomy.jpg" alt="Diplomy pro děti" loading="lazy"><span class="pbody"><b>Diplomy pro děti</b><span>i na konec tábora</span><span class="pp">49 Kč</span></span></a></div>
+</div></section>
+
+<section class="band" id="druziny"><div class="wrap">
+  <h2>Pro družiny</h2>
+  <p>Volnočasové hry pro děti v družině: pohybové do herny i na hřiště, logické na zklidnění a karetní s kartami k tisku.</p>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/m9WJw" target="_blank" rel="noopener"><img src="c_druzina.jpg" alt="Hry do družiny" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Hry do družiny</b><span>30 her + karty k tisku</span><span class="pp">119 Kč</span></span></a><a class="prod" href="https://payhip.com/b/tYC9d" target="_blank" rel="noopener"><img src="c_club.jpg" alt="After-School Club Games" loading="lazy"><span class="pbody"><span class="tag on">English</span><b>After-School Club Games</b><span>30 games + cards</span><span class="pp">119 Kč</span></span></a><a class="prod" href="https://payhip.com/b/rTJeR" target="_blank" rel="noopener"><img src="c_kosticky.jpg" alt="Kostičkový svět" loading="lazy"><span class="pbody"><b>Kostičkový svět</b><span>klidová aktivita s počítáním</span><span class="pp">59 Kč</span></span></a><a class="prod" href="https://payhip.com/b/8z5bv" target="_blank" rel="noopener"><img src="c_jmenovky.jpg" alt="Jmenovky pro žáky" loading="lazy"><span class="pbody"><b>Jmenovky</b><span>371 jmen · na šatnu i přihrádky</span><span class="pp">49 Kč</span></span></a></div>
+</div></section>
+
+<section class="band mint" id="rodice"><div class="wrap">
+  <h2>Pro rodiče a odborníky</h2>
+  <p>Obrázkový režim dne pro nejmenší, grafomotorika, praktické listy pro rodiče dětí s ADHD a přehledné karty o terapiích pro děti – od speciální pedagožky s 10 lety praxe.</p>
+  <div class="prods"><a class="prod" href="https://payhip.com/b/7FEVg" target="_blank" rel="noopener"><img src="c_r_mujden.jpg" alt="Můj den – obrázkový režim dne" loading="lazy"><span class="pbody"><span class="tag on">NOVINKA · 1–6 let</span><b>Můj den – obrázkový režim dne</b><span>50 kartiček · tabule Teď–Potom · jesle, školka i domov</span><span class="pp">79 Kč</span></span></a><a class="prod" href="https://payhip.com/b/UaNKq" target="_blank" rel="noopener"><img src="c_r_myday.jpg" alt="My Day – visual routine cards" loading="lazy"><span class="pbody"><span class="tag on">English · ages 1–6</span><b>My Day</b><span>50 visual routine cards</span><span class="pp">79 Kč</span></span></a><a class="prod" href="https://payhip.com/b/erLXN" target="_blank" rel="noopener"><img src="c_r_poradna.jpg" alt="Kdy jít do poradny? Kontrolní seznam pro rodiče" loading="lazy"><span class="pbody"><span class="tag on">Zdarma</span><b>Kdy jít do poradny?</b><span>kontrolní seznam · čtení, psaní, počítání, pozornost</span><span class="pp">0 Kč</span></span></a><a class="prod" href="https://payhip.com/b/425TB" target="_blank" rel="noopener"><img src="c_r_psani.jpg" alt="Psaní bez slz – grafomotorika" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Psaní bez slz</b><span>grafomotorika · 10 listů · návod · předškoláci a 1. třída</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/0zXxe" target="_blank" rel="noopener"><img src="c_r_psani_en.jpg" alt="Happy Handwriting – pre-writing" loading="lazy"><span class="pbody"><span class="tag on">English</span><b>Happy Handwriting</b><span>pre-writing skills · ages 4–7</span><span class="pp">99 Kč</span></span></a><a class="prod" href="https://payhip.com/b/3NvMt" target="_blank" rel="noopener"><img src="c_r_poradna_en.jpg" alt="When to ask for help? Checklist" loading="lazy"><span class="pbody"><span class="tag on">Free</span><b>When to ask for help?</b><span>checklist for parents</span><span class="pp">Free</span></span></a><a class="prod" href="https://payhip.com/b/OtAH2" target="_blank" rel="noopener"><img src="c_adhd.jpg" alt="Dítě s ADHD doma" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Dítě s ADHD doma</b><span>listy pro rodiče · první kroky · puberta</span><span class="pp">119 Kč</span></span></a><a class="prod" href="https://payhip.com/b/aUnLq" target="_blank" rel="noopener"><img src="c_terapie.jpg" alt="Terapie pro děti" loading="lazy"><span class="pbody"><span class="tag on">Nové</span><b>Terapie pro děti</b><span>12 karet · muzikoterapie, canisterapie…</span><span class="pp">79 Kč</span></span></a><a class="prod" href="https://payhip.com/b/KRD51" target="_blank" rel="noopener"><img src="c_adhd_en.jpg" alt="Living with ADHD at Home" loading="lazy"><span class="pbody"><span class="tag on">English</span><b>Living with ADHD at Home</b><span>sheets for parents</span><span class="pp">119 Kč</span></span></a><a class="prod" href="https://payhip.com/b/mWLw8" target="_blank" rel="noopener"><img src="c_therapy.jpg" alt="Therapies for Children" loading="lazy"><span class="pbody"><span class="tag on">English</span><b>Therapies for Children</b><span>12 cards</span><span class="pp">79 Kč</span></span></a></div>
+</div></section>
+
+<section class="band" id="pripravujeme"><div class="wrap">
+  <h2>Další balíčky v řadě</h2>
+  <p>Řada poroste postupně: čtení, matematika, grafomotorika a pozornost, vždy pro předškoláky, 1.–2. a 3.–5. třídu.</p>
+  <div class="series">
+    <div class="pk"><span class="tag on">K dispozici</span><b>Čtení krok za krokem</b><span>1.–2. třída</span></div>
+    <div class="pk"><span class="tag">Připravuji</span><b>Počítání do 20</b><span>1.–2. třída</span></div>
+    <div class="pk"><span class="tag">Připravuji</span><b>Uvolňovací cviky</b><span>předškoláci</span></div>
+    <div class="pk"><span class="tag">Připravuji</span><b>Násobilka s oporou</b><span>3.–5. třída</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="doucovani"><div class="wrap">
+  <h2>Online doučování a ceník</h2>
+  <p>Lekce probíhají online přes videohovor, v klidu a v tempu, které dítěti vyhovuje. Čas lekce domluvíme podle potřeb dítěte.</p>
+  <div class="teach">
+    <div class="card"><h3>Doučování na základní škole</h3><p>Pomoc s učivem 1. stupně ZŠ, kromě cizích jazyků.</p><ul><li>čeština: čtení, psaní, pravopis</li><li>matematika</li><li>příprava na písemky a domácí úkoly</li></ul><p class="cena">500 Kč <span>/ 60 minut</span></p><p class="bal">5 hodin za 2 375 Kč (sleva 5 %)</p></div>
+    <div class="card"><h3>Speciálně pedagogická péče</h3><p>Pro děti se specifickými poruchami učení, poruchami pozornosti a chování nebo s IVP.</p><ul><li>nácvik čtení a psaní při dyslexii a dysgrafii</li><li>matematika při dyskalkulii</li><li>soustředění a organizace práce</li></ul><p class="cena">600 Kč <span>/ 60 minut</span></p><p class="bal">5 hodin za 2 850 Kč (sleva 5 %)</p></div>
+    <div class="card"><h3>Konzultace pro rodiče</h3><p>Jak doma pracovat s dítětem, které má potíže s učením.</p><ul><li>domácí příprava bez hádek</li><li>výběr vhodných materiálů</li><li>doporučení z poradny v praxi</li></ul><p class="cena">500 Kč <span>/ 60 minut</span></p></div>
+  </div>
+</div></section>
+
+<section class="band mint" id="o-mne"><div class="wrap about">
+  <div class="me"><img src="foto.jpg" alt="Bc. Sylva Čadinová"><div class="badge"><div><b>10</b><span>let praxe</span></div></div></div>
+  <div>
+    <h2>Jmenuji se Sylva Čadinová</h2>
+    <p>Jsem speciální pedagožka, učitelka a vychovatelka. Deset let učím ve speciální škole děti s poruchami učení a chování a děti s lehkým mentálním postižením.</p>
+    <p>Pracovní listy tvořím tak, jak je sama používám s dětmi: krátké úkoly, jasné zadání a hodně příležitostí k úspěchu.</p>
+  </div>
+</div></section>
+
+<footer class="band" id="kontakt"><div class="wrap">
+  <div>
+    <h2 style="color:#fff;font-size:32px">Kontakt</h2>
+    <p class="js-contact">Bc. Sylva Čadinová · sylvacadinova@gmail.com</p>
+    <p class="social">
+      <a href="https://payhip.com/Sylvauci" target="_blank" rel="noopener">🛒 Obchod Payhip</a>
+      <a href="https://www.facebook.com/profile.php?id=61596858072951" target="_blank" rel="noopener">📘 Facebook</a>
+      <a href="https://www.facebook.com/groups/2390950501674116" target="_blank" rel="noopener">👥 FB skupina</a>
+      <a href="https://www.instagram.com/sylva.uci/" target="_blank" rel="noopener">📷 Instagram</a>
+      <a href="https://cz.pinterest.com/sylvacadinova/" target="_blank" rel="noopener">📌 Pinterest</a>
+      <a href="https://www.tiktok.com/@sya22449" target="_blank" rel="noopener">🎵 TikTok</a>
+    </p>
+  </div>
+  <p>© 2026 Sylva učí · Materiály jsou jen pro osobní použití v jedné rodině nebo třídě.</p>
+</div></footer>
+
+<script>
+{
+  const nav = document.querySelector("nav");
+  const setNavH = () => document.documentElement.style.setProperty("--navh", (nav.offsetHeight + 12) + "px");
+  setNavH(); addEventListener("resize", setNavH);
+  if (location.hash) { const t = document.querySelector(location.hash); if (t) setTimeout(() => t.scrollIntoView(), 50); }
+  const BUY_URL = "https://payhip.com/b/gv4Rm";
+  const SAMPLE_URL = "https://payhip.com/b/n0iLZ";
+  const EMAIL = "sylvacadinova@gmail.com";
+
+  const setLinks = (sel, url) => {
+    for (const a of document.querySelectorAll(sel)) {
+      if (url) { a.href = url; a.rel = "noopener"; a.target = "_blank"; }
+      else { a.setAttribute("aria-disabled", "true"); a.tabIndex = -1; }
+    }
+  };
+  setLinks(".js-buy", BUY_URL);
+  setLinks(".js-sample", SAMPLE_URL);
+  // Rozlišení návštěv: zdroj z adresy stránky (např. ?utm_source=instagram) se předá dál na Payhip, jinak "web"
+  const here = new URLSearchParams(location.search);
+  const SRC = here.get("utm_source") || "web", MED = here.get("utm_medium") || "sylvauci-web";
+  for (const a of document.querySelectorAll('a[href*="payhip.com"]')) {
+    try {
+      const u = new URL(a.href);
+      if (!u.searchParams.has("utm_source")) { u.searchParams.set("utm_source", SRC); u.searchParams.set("utm_medium", MED); a.href = u.toString(); }
+    } catch (e) {}
+  }
+  if (!BUY_URL) {
+    for (const el of document.querySelectorAll(".js-state")) el.textContent = "Prodej spouštíme v prosinci 2026.";
+  }
+  if (EMAIL) {
+    const p = document.querySelector(".js-contact");
+    p.textContent = "Bc. Sylva Čadinová · ";
+    const a = document.createElement("a");
+    a.href = "mailto:" + EMAIL; a.textContent = EMAIL;
+    a.target = "_blank"; a.rel = "noopener";
+    p.appendChild(a);
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = "Zkopírovat adresu";
+    b.style.cssText = "margin-left:12px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer";
+    b.addEventListener("click", async () => {
+      let ok = false;
+      try { await navigator.clipboard.writeText(EMAIL); ok = true; } catch (e) {
+        try { const t = document.createElement("textarea"); t.value = EMAIL; document.body.appendChild(t); t.select(); ok = document.execCommand("copy"); t.remove(); } catch (e2) {}
+      }
+      b.textContent = ok ? "Zkopírováno ✓" : EMAIL;
+      setTimeout(() => b.textContent = "Zkopírovat adresu", 2500);
+    });
+    p.appendChild(b);
+  }
+}
+</script>
+</body>
+</html>

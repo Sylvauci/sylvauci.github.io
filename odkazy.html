@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sylva učí – odkazy</title>
+<meta name="description" content="Obchod, materiály zdarma a doučování od speciální pedagožky Sylvy Čadinové.">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6SP5W24FVG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6SP5W24FVG');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--teal:#2a7f7a;--deep:#1e5f5b;--mint:#e3f2f0;--sun:#f2b134;--ink:#1f2a2a;--soft:#4a5a59;--line:#cfe5e1}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:17px/1.5 Nunito,system-ui,sans-serif;color:var(--ink);background-color:var(--mint);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:26px 26px}
+main{max-width:520px;margin:0 auto;padding:36px 18px 40px;text-align:center}
+.me{width:112px;height:112px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 6px 18px rgba(20,60,58,.2)}
+h1{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:34px;line-height:1.05;margin:12px 0 4px;color:var(--teal)}
+.sub{margin:0 0 22px;color:var(--soft);font-size:16px}
+a.b{display:flex;align-items:center;gap:14px;text-align:left;background:#fff;border:2px solid var(--teal);border-radius:16px;padding:14px 16px;margin-bottom:12px;text-decoration:none;color:var(--ink);font-weight:700;box-shadow:0 3px 0 var(--deep)}
+a.b:active{transform:translateY(2px);box-shadow:0 1px 0 var(--deep)}
+a.b.main{background:var(--teal);color:#fff}
+a.b.sun{background:var(--sun);border-color:#d3951f;box-shadow:0 3px 0 #b97d10;color:#3a2a00}
+a.b span.e{font-size:26px;flex:none;width:34px;text-align:center}
+a.b small{display:block;font-weight:600;font-size:14px;opacity:.85}
+a.b:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.soc{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+.soc a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;color:var(--teal);font-weight:700;font-size:15px}
+footer{font-size:13px;color:var(--soft);margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+  <img class="me" src="foto.jpg" alt="Bc. Sylva Čadinová">
+  <h1>Sylva učí</h1>
+  <p class="sub">Speciální pedagožka · pracovní listy, hry a online doučování</p>
+
+  <a class="b main" href="https://payhip.com/Sylvauci"><span class="e">🛒</span><span>Obchod s materiály<small>pracovní listy, hry a prezentace k tisku</small></span></a>
+  <a class="b sun" href="https://payhip.com/b/caQXx"><span class="e">🎁</span><span>Vánoční bojovka zdarma<small>celá šifrovací hra pro děti od 6 let</small></span></a>
+  <a class="b" href="https://payhip.com/b/erLXN"><span class="e">🔍</span><span>Kdy jít do poradny?<small>kontrolní seznam pro rodiče zdarma</small></span></a>
+  <a class="b" href="index.html#doucovani"><span class="e">💬</span><span>Online doučování a konzultace<small>čeština, matematika, speciálně pedagogická péče</small></span></a>
+  <a class="b" href="index.html"><span class="e">⭐</span><span>Celý web Sylva učí<small>všechny materiály přehledně na jednom místě</small></span></a>
+  <a class="b" href="mailto:sylvacadinova@gmail.com"><span class="e">✉️</span><span>Napište mi<small>sylvacadinova@gmail.com</small></span></a>
+
+  <div class="soc">
+    <a href="https://www.instagram.com/sylva.uci/">Instagram</a>
+    <a href="https://www.facebook.com/profile.php?id=61596858072951">Facebook</a>
+    <a href="https://www.facebook.com/groups/2390950501674116">FB skupina</a>
+    <a href="https://www.tiktok.com/@sya22449">TikTok</a>
+    <a href="https://cz.pinterest.com/sylvacadinova/">Pinterest</a>
+  </div>
+  <footer>© 2026 Sylva učí · Bc. Sylva Čadinová</footer>
+</main>
+<script>
+// Zdroj návštěvy z adresy (např. odkazy?utm_source=instagram&utm_medium=bio) se předá na Payhip i na web
+const q = new URLSearchParams(location.search);
+const SRC = q.get("utm_source") || "odkazy", MED = q.get("utm_medium") || "bio";
+for (const a of document.querySelectorAll("a.b, .soc a")) {
+  const href = a.getAttribute("href");
+  if (href.startsWith("mailto:")) continue;
+  try {
+    const u = new URL(href, location.href);
+    if (u.hostname.includes("payhip.com") || u.hostname === location.hostname) {
+      u.searchParams.set("utm_source", SRC); u.searchParams.set("utm_medium", MED); a.href = u.toString();
+    }
+    if (u.hostname !== location.hostname) { a.target = "_blank"; a.rel = "noopener"; }
+  } catch (e) {}
+}
+</script>
+</body>
+</html>
