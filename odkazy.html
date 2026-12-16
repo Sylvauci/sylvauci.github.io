@@ -67,5 +67,57 @@ for (const a of document.querySelectorAll("a.b, .soc a")) {
   } catch (e) {}
 }
 </script>
+<style>
+.owl-m{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:flex-end;gap:6px;pointer-events:none}
+.owl-m>*{pointer-events:auto}
+.owl-m svg{width:110px;height:110px;cursor:pointer;animation:owlbob 1.6s ease-in-out infinite;filter:drop-shadow(0 6px 8px rgba(0,0,0,.18));transform-origin:50% 90%}
+.owl-m svg:hover{animation:owlhop .5s ease-out}
+@keyframes owlbob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+@keyframes owlhop{0%{transform:translateY(0)}40%{transform:translateY(-22px) scale(1.05)}100%{transform:translateY(0)}}
+.o-wl{transform-origin:22px 50px;animation:owlwl 3s ease-in-out infinite}
+.o-wr{transform-origin:78px 50px;animation:owlwr 3s ease-in-out infinite}
+@keyframes owlwl{0%,15%,48%,100%{transform:rotate(0)}22%,38%{transform:rotate(38deg)}30%{transform:rotate(18deg)}}
+@keyframes owlwr{0%,15%,48%,100%{transform:rotate(0)}22%,38%{transform:rotate(-38deg)}30%{transform:rotate(-18deg)}}
+.o-lid{transform-box:fill-box;transform-origin:center top;transform:scaleY(0);animation:owlblink 4s infinite}
+@keyframes owlblink{0%,91%,100%{transform:scaleY(0)}95%{transform:scaleY(1)}}
+.owl-bub{position:relative;display:block;margin-bottom:70px;max-width:220px;background:#fff;color:#263256;border:2px solid #263256;border-radius:16px;padding:10px 30px 10px 14px;font:700 15px/1.35 Nunito,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.15);opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+.owl-bub.show{opacity:1;transform:none}
+.owl-bub:after{content:"";position:absolute;right:-10px;bottom:14px;border:8px solid transparent;border-left-color:#263256}
+.owl-x{position:absolute;top:2px;right:6px;border:0;background:none;color:#7a8199;font:700 16px system-ui;cursor:pointer;padding:2px}
+@media (max-width:600px){.owl-m svg{width:84px;height:84px}.owl-bub{font-size:14px;max-width:180px;margin-bottom:54px}}
+@media (prefers-reduced-motion:reduce){.owl-m svg,.o-wl,.o-wr,.o-lid{animation:none}}
+</style>
+<div class="owl-m" aria-label="Sova Hádalka">
+<a class="owl-bub" href="https://payhip.com/Sylvauci?utm_source=instagram&amp;utm_medium=maskot&amp;utm_campaign=novinky" target="_blank" rel="noopener"><span class="owl-t">Ahoj, jsem sova Hádalka!</span><button class="owl-x" type="button" aria-label="Zavřít">×</button></a>
+<svg viewBox="0 0 100 100" role="img" aria-label="Sova Hádalka mává">
+<polygon points="25,24 20,6 40,18" fill="#FF965A"/><polygon points="75,24 80,6 60,18" fill="#FF965A"/>
+<g class="o-wl"><ellipse cx="18" cy="64" rx="12" ry="20" fill="#EB7846"/></g>
+<g class="o-wr"><ellipse cx="82" cy="64" rx="12" ry="20" fill="#EB7846"/></g>
+<ellipse cx="50" cy="53" rx="36" ry="41" fill="#FF965A"/>
+<ellipse cx="50" cy="68" rx="22" ry="22" fill="#FFE4BE"/>
+<g fill="none" stroke="#F0BE8C" stroke-width="1.2" stroke-linecap="round"><path d="M37 59q3 3 6 0M47 59q3 3 6 0M57 59q3 3 6 0M37 69q3 3 6 0M47 69q3 3 6 0M57 69q3 3 6 0M47 79q3 3 6 0"/></g>
+<circle cx="36" cy="36" r="14" fill="#fff" stroke="#F0C8A0"/><circle cx="64" cy="36" r="14" fill="#fff" stroke="#F0C8A0"/>
+<circle cx="36" cy="36" r="7" fill="#263256"/><circle cx="64" cy="36" r="7" fill="#263256"/>
+<circle cx="34" cy="33" r="2" fill="#fff"/><circle cx="62" cy="33" r="2" fill="#fff"/>
+<ellipse class="o-lid" cx="36" cy="36" rx="14.5" ry="14.5" fill="#FF965A"/><ellipse class="o-lid" cx="64" cy="36" rx="14.5" ry="14.5" fill="#FF965A"/>
+<circle cx="24" cy="48.5" r="4" fill="#FF7878"/><circle cx="76" cy="48.5" r="4" fill="#FF7878"/>
+<polygon points="46,46 54,46 50,54" fill="#FFC43D"/>
+<g fill="#FFC43D"><ellipse cx="39" cy="94" rx="2" ry="3"/><ellipse cx="42" cy="94" rx="2" ry="3"/><ellipse cx="45" cy="94" rx="2" ry="3"/><ellipse cx="55" cy="94" rx="2" ry="3"/><ellipse cx="58" cy="94" rx="2" ry="3"/><ellipse cx="61" cy="94" rx="2" ry="3"/></g>
+<polygon points="50,5 51.8,9.5 56.5,9.6 52.8,12.4 54.1,17 50,14.3 45.9,17 47.2,12.4 43.5,9.6 48.2,9.5" fill="#FFC43D"/>
+</svg>
+</div>
+<script>
+(function(){
+  var box=document.querySelector('.owl-m'); if(!box) return;
+  var bub=box.querySelector('.owl-bub'), t=box.querySelector('.owl-t'), x=box.querySelector('.owl-x'), svg=box.querySelector('svg');
+  var msgs=['Ahoj, jsem sova Hádalka!','Máme 3 nové materiály pro děti 💛','Do 24. 12. sleva −50 % s kódem VANOCE','Klikni a mrkni do obchodu ↗'];
+  var i=0, closed=false;
+  try{closed=sessionStorage.getItem('owlClosed')==='1'}catch(e){}
+  if(!closed) setTimeout(function(){bub.classList.add('show')},1500);
+  setInterval(function(){ if(closed) return; bub.classList.remove('show'); setTimeout(function(){ i=(i+1)%msgs.length; t.textContent=msgs[i]; bub.classList.add('show'); },400); },5000);
+  x.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); closed=true; bub.classList.remove('show'); try{sessionStorage.setItem('owlClosed','1')}catch(err){} });
+  svg.addEventListener('click',function(){ closed=false; bub.classList.add('show'); try{sessionStorage.removeItem('owlClosed')}catch(err){} });
+})();
+</script>
 </body>
 </html>
